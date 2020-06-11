@@ -22,7 +22,7 @@ c.Various kinds of Loops: definite and indefinite loops, using files in loops, N
 ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP2/Screenshots/saOutout.JPG)
 ## Task 3:
 ### Code:
-https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP2/Screenshots/cCode.JPG
+![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP2/Screenshots/cCode.JPG)
 ### File Used:
 ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP2/Screenshots/cFile.JPG)
 ### Output:
