@@ -23,7 +23,11 @@ c.Various kinds of Loops: definite and indefinite loops, using files in loops, N
 ## Task 3:
 ### Code:
 ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP2/Screenshots/cCode.JPG)
+
+As you can see in the project directory there is no output file "test.txt" created till now.
 ### File Used:
 ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP2/Screenshots/cFile.JPG)
 ### Output:
 ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP2/Screenshots/cOutput.JPG)
+
+After I ran the code, 'test.txt' is created with the required output.
