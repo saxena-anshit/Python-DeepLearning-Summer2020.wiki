@@ -7,26 +7,20 @@ In this lesson, we will review Clustering
 4. Calculate the silhouette score for the above clustering
 5. Try feature scaling to see if it will improve the Silhouette score 
 4. Apply PCA on the same dataset.
-## Task 
+## K means without scaling and PCA 
 ### Finding null values
 ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP6/null1.JPG)
 ### Removing null values by the mean
-![]()
+![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP6/null2.JPG)
 ### Elbow Method to get a good number of clusters - in this case 2
-![]()
+![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP6/s1.JPG)
 ### Clustering
-![]()
+![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP6/clusters.png)
+### K means with Scaling and PCA
+![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP6/scaler.JPG)
 ### 
-![]()
+![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP6/null3.JPG)
 ### 
-![]()
+![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP6/s2.JPG)
 ### 
-![]()
-### 
-![]()
-### 
-![]()
-### 
-![]()
-### 
-![]()
+![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP6/clusters2.png)
