@@ -18,9 +18,11 @@ In this lesson, we will review Clustering
 ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP6/clusters.png)
 ### K means with Scaling and PCA
 ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP6/scaler.JPG)
-### 
+### Handling null values by replacing by the mean
 ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP6/null3.JPG)
-### 
+### Getting the score Scaling+PCA+Kmeans
 ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP6/s2.JPG)
-### 
+### Clsutering visualization
 ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP6/clusters2.png)
+
+### In this case, only Kmeans performed better than Scaling+PCA+Kmeans as it got better silhouette score
