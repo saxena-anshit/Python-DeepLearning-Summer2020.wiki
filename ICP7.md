@@ -19,7 +19,7 @@ f. Named Entity Recognition
 ### Results
 |  | Without Stop_Words | With Stop_Words |
 | ------------- | ------------- | ------------- |
-| **Without SVM and Without Bigrams**  | Content Cell  |  |
-| **With SVM and Without Bigrams**  | Content Cell  |  |
-| **Without SVM and With Bigrams**  | Content Cell  |  |
-| **With SVM and With Bigrams**  | Content Cell  |  |
+| **Without SVM and Without Bigrams**  | ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP7/wSwBwSVM.JPG) | ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP7/wBwSVM.JPG) |
+| **With SVM and Without Bigrams**  | ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP7/wSwB.JPG) | ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP7/wB.JPG) |
+| **Without SVM and With Bigrams**  | ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP7/wSwSVM.JPG) | ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP7/wSVM.JPG) |
+| **With SVM and With Bigrams**  | ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP7/wS.JPG) | ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP7/e.JPG) |
