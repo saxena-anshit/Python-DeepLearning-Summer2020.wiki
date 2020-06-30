@@ -23,3 +23,17 @@ f. Named Entity Recognition
 | **With SVM and Without Bigrams**  | ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP7/wSwB.JPG) | ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP7/wB.JPG) |
 | **Without SVM and With Bigrams**  | ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP7/wSwSVM.JPG) | ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP7/wSVM.JPG) |
 | **With SVM and With Bigrams**  | ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP7/wS.JPG) | ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP7/e.JPG) |
+### Observations
+1. Removing stop words from the data always improves the accuracy
+2. Using Bigrams alone may not improve the accuracy but classifying with SVM using bigrams improves the accuracy
+## Task 2
+### Importing libraries to scrape web data and adding to the file
+![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP7/nltk1.JPG)
+###
+![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP7/nltk2.JPG)
+###
+![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP7/nltk3.JPG)
+###
+![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP7/nltk4.JPG)
+###
+![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP7/nltk5.JPG)
