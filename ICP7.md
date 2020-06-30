@@ -15,3 +15,9 @@ c. Stemming
 d. Lemmatization 
 e. Trigram
 f. Named Entity Recognition
+## Task 1
+### Results
+|  | Without Stop_Words | With Stop_Words |
+| ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
