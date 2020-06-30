@@ -29,11 +29,11 @@ f. Named Entity Recognition
 ## Task 2
 ### Importing libraries to scrape web data and adding to the file
 ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP7/nltk1.JPG)
-###
+### Adding nltk library and reading the file
 ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP7/nltk2.JPG)
-###
+### Doing tokenization, POS tagging, Lemmatization and Stemming
 ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP7/nltk3.JPG)
-###
+### Making Trigrams
 ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP7/nltk4.JPG)
-###
+### Performing Named Entity Recognition
 ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/ICP7/nltk5.JPG)
