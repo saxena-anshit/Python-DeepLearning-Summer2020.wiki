@@ -19,11 +19,7 @@ f. Named Entity Recognition
 ### Results
 |  | Without Stop_Words | With Stop_Words |
 | ------------- | ------------- | ------------- |
-| Without SVM and Without Bigrams  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Without SVM and Without Bigrams  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Without SVM and Without Bigrams  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Without SVM and Without Bigrams  | Content Cell  |
-| Content Cell  | Content Cell  |
+| **Without SVM and Without Bigrams**  | Content Cell  |  |
+| **With SVM and Without Bigrams**  | Content Cell  |  |
+| **Without SVM and With Bigrams**  | Content Cell  |  |
+| **With SVM and With Bigrams**  | Content Cell  |  |
