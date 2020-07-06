@@ -138,15 +138,15 @@ c. Try SVM with linear and non-linear kernels and report which one gives better 
 This dataset is about past loans. The Loan_train.csv data set includes details of 346 customers whose loans are already paid off or defaulted.
  
 It includes following fields:
-Field : Description
-Loan_status : Whether a loan is paid off on in collection (Categorical)
-Principal : Basic principal loan amount at the (Numeric)
-Terms : Origination terms which can be weekly (7 days), biweekly, and monthly payoff schedule (Categorical)
-Effective_date : When the loan got originated and took effects (Date: Non-Numeric)
-Due_date : Since it’s one-time payoff schedule, each loan has one single due date (Date: Non-Numeric)
-Age : Age of applicant (Numeric)
-Education : Education of applicant (Categorical)
-Gender : The gender of applicant (Categorical)
+* Field : Description
+* Loan_status : Whether a loan is paid off on in collection (Categorical)
+* Principal : Basic principal loan amount at the (Numeric)
+* Terms : Origination terms which can be weekly (7 days), biweekly, and monthly payoff schedule (Categorical)
+* Effective_date : When the loan got originated and took effects (Date: Non-Numeric)
+* Due_date : Since it’s one-time payoff schedule, each loan has one single due date (Date: Non-Numeric)
+* Age : Age of applicant (Numeric)
+* Education : Education of applicant (Categorical)
+* Gender : The gender of applicant (Categorical)
 
 ### Exploratory Data Analysis (EDA)
 Let’s see how many of each class is in our data set
