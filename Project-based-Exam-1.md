@@ -78,8 +78,7 @@ c. The clustering results indicate that the data was split well among 5 clustere
 
 ![](https://github.com/Daylanq10/Python-DL_2020/blob/master/Python_Exam-1/Exam-code1.jpg)
 
-### Video for Q2 - https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a7305954-3015-409d-810
-9-abf000f5515e
+### Video for Q2 - https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a7305954-3015-409d-8109-abf000f5515e
 
 # Question 3
 
