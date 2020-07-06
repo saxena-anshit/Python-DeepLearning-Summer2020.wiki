@@ -199,87 +199,59 @@ c. Try SVM with linear and non-linear kernels and report which one gives better 
 ## Task a:
 ### About dataset
 
-This dataset is about past loans. The Loan_train.csv data set includes details of 346 customers whose loans are already paid off or defaulted.
+We have chosen a dataset for loan prediction with customer data.
  
 It includes following fields:
-* Field : Description
-* Loan_status : Whether a loan is paid off on in collection (Categorical)
-* Principal : Basic principal loan amount at the (Numeric)
-* Terms : Origination terms which can be weekly (7 days), biweekly, and monthly payoff schedule (Categorical)
-* Effective_date : When the loan got originated and took effects (Date: Non-Numeric)
-* Due_date : Since it’s one-time payoff schedule, each loan has one single due date (Date: Non-Numeric)
-* Age : Age of applicant (Numeric)
-* Education : Education of applicant (Categorical)
-* Gender : The gender of applicant (Categorical)
+Loan_status, Principal, Terms, Effective_date, Due_date, Age, Education and Gender.<br>
+**Numeric Fields**: Principal, Terms, Age.
+**Non-Numeric Fields**: Effective_date, Due_date Education and Gender.
 
 ### Exploratory Data Analysis (EDA)
-Let’s see how many of each class is in our data set
+Checking the classes in the dataset
 ### Principal
 ![principal](https://user-images.githubusercontent.com/1732922/86618187-7b194d00-bf86-11ea-85ad-3a97222f229c.png)
 ### Age
 ![age](https://user-images.githubusercontent.com/1732922/86618189-7c4a7a00-bf86-11ea-857f-8fbb7499f4fa.png)
-
-86 % of females pay their loans while only 73 % of males pay their loans.
+The percentage of females who pay their loans are 86% whereas only 73% males pay their loans.
 ### Day of week
 ![dayofweek](https://user-images.githubusercontent.com/1732922/86618192-7ce31080-bf86-11ea-9b8b-5f84fce6854c.png)
 
 
-We see that people who get the loan at the end of the week don't pay it off, so lets use Feature binarization to set a threshold value less then day 4.
-
+Threshold value set to 4 for binary classification of features as people taking loans on weekends tend to not pay it.
 For the non-numeric columns, we applied **binarization** and **one-hot encoding** to convert to numeric columns.
 
 After **feature selection** and **normalizing** the data, we fit the models.
 
 ### Classification
 ## 1. NAIVE BAYES (NB)
-Naive Bayes classifies objects based on Bayes' Theorem with an assumption that the predictors (features) are independent of each other.<br>Bayes theorem is a way to calculate posterior probability P(c|x) from the P(c), P(x), P(x|c).<br>Naive Bayes is naive because it assumes the presence of a particular feature is completely unrelated to the presence of another, and each of them contribute to the posterior probability independently.<br>Therefore the posterior probability could be expressed as follows:
+
+Naive Bayes is a simple model which relies on the Bayes’ Theorem. It assumes that the features are independent of each other and hence called naive.
 
 ![Bayes' Theorem](https://anniepyim.github.io/kaggle_images/Bayes_rule.png)
 
 [Bayes' Theorem](https://www.analyticsvidhya.com/blog/2017/09/naive-bayes-explained/)<br>
 
-We could use Naive Bayes to calculate the probability of some class c given the condition x.
-
-**Step 1**: We convert the data to a frequency table.<br>
-
-**Step 2**: We calculate the probability of each outcome P(c), each weather condition P(x), and the likelihood P(x|c)<br>
-
-**Step 3**: We can then plug in the numbers into the NB equation above to calculate the probability of each outcome (class) given some weather condition P(c|x). Assign the object to the class with the highest probability<br>
-
-It's called **Gaussian NB** because it assumes the distribution of likelihood of features P(x|c) to be **Gaussian** (normal).<br>
-
-**Pros**:
-* Fast and relatively high accuracy in multiclass problem<br>
-* Performs well with less training data (when the assumption of independence hold, and the input features are categorical)<br>
-
-**Cons**:
-* Assumption of independent predictors, which is almost impossible in real life situation<br>
-* Assumption of normally distributed input features, if it's continuous<br>
-* If the categorical variable has a category in the test data but not in the train data, the probability of this cat will be assigned zero and prediction is not possible
 
 ## 2. K-NEAREST NEIGHBOUR (kNN)
-kNN classified an object by a majority vote of the object's neighbours, in the space of input parameters. The object is assigned to the class which is most common among its k (an integer specified by human) nearest neighbour. It is a non-parametric, lazy algorithm. It's non-parametric since it does not make any assumption on data distribution (the data does not have to be normally distributed). It is lazy since it does not really learn any model and make generalization of the data (It does not train some parameters of some function where input X gives output y).<br>
+
 
 ![kNN](https://anniepyim.github.io/kaggle_images/kNN.png)
+An image displaying how kNN works.
 
 ## 3. Support Vector Machine
-Support Vector Machine (SVM) constructs a hyperplane (or a set of hyperplanes in higher dimensional space) in the feature space, that could separate objects into classes. A good hyperplane is the one that has the largest distance to the nearest training data-point of any class. Those nearest training data points are called Support Vectors.
+Support Vector Machine (SVM) builds a hyperplane in the feature space, that could isolate objects into classes. A decent hyperplane is the one that has the biggest separation to the closest points. Those pints are called Support Vectors.
 
 ![SVM](https://anniepyim.github.io/kaggle_images/SVM_1.png)
+Hyperplanes in SVM
 
-* H1 is not a good hyperplane as it doesn't separate the classes
-* H2 does but only with small margin
-* H3 separates them with maximum margin (distance)
-
-### Parameters of SVM
-There are three main parameters which we could play with when constructing a SVM classifier:
-
-* Type of kernel
-* Gamma value
-* C value
+### SVM Parameters 
+SVM has three parameters which can be used to fine tune our model:
+Type of kernel
+C value and
+Gamma value
 
 ### Report
-The accuracy of the built model using different evaluation metrics:
+The performance of the above models compared using Jaccard and F1-score:
 
 |Algorithm | Jaccard |	F1-score	|
 |------|------|------|
@@ -289,3 +261,4 @@ The accuracy of the built model using different evaluation metrics:
 |Non-Linear SVM|0.80	|0.76	|
 
 Video: https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6078d088-5360-4099-a2d8-abf00111ba4b
+
