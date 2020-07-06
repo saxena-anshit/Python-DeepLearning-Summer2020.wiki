@@ -45,7 +45,7 @@ The unbalanced would affect the accuracy of classifying the minor group since th
 
 ![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/pictures/createnewdata.png)
 
-![]https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/pictures/score.png)
+![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/pictures/score.png)
 
 ![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/pictures/confusionmatrix.png)
 
@@ -103,23 +103,16 @@ Both are a part of scikit-learn, a machine learning library for python.
 ### For the purpose of classification I used two models - Multinomial Naive Bayes and SVM (Linear, Polynomial and Sigmoid)
 | | With CountVectorizer | With TFIDFVectorizer |
 | ------ | ------ | ------ |
-| MultinomialNB | 0.9757847533632287 | 0.968609865470852 | 
-| Linear SVM | 0.9820627802690582 | 0.9802690582959641 | 
-| Poly SVM | 0.9408071748878923 | 0.9399103139013453 |
-| Sigmoid SVM | 0.9802690582959641 | 0.97847533632287 |
+| **MultinomialNB** | 0.9757847533632287 | 0.968609865470852 | 
+| **Linear SVM** | 0.9820627802690582 | 0.9802690582959641 | 
+| **Poly SVM** | 0.9408071748878923 | 0.9399103139013453 |
+| **Sigmoid SVM** | 0.9802690582959641 | 0.97847533632287 |
 ### Observations - For this particular data set
 * CountVectorizer performed better across all the models than TFIDFVectorizer
 * SVM performed better than Multinomial Naive Bayes
 * Linear SVM performed best
 
 ### Video Link for Q4 - https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=c5d8a045-7af1-462b-a01a-abf0010361f4
-
-
-
-
-
-
-
 
 # Q5
 Pick any dataset online for the classification problem which includes both numeric and non-numeric features.
