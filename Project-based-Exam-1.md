@@ -78,8 +78,73 @@ c. The clustering results indicate that the data was split well among 5 clustere
 
 ![](https://github.com/Daylanq10/Python-DL_2020/blob/master/Python_Exam-1/Exam-code1.jpg)
 
-### Video for Q2 - https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a7305954-3015-409d-8109-abf000f5515e
+### Video for Q2 - https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a7305954-3015-409d-810
+9-abf000f5515e
 
+# Question 3
+
+### Dataset
+[Click here](https://umkc.app.box.com/s/de9bdscv3ys9ff1sjogbfzppzy1o477a) to download dataset. 
+
+The data file is a CSV titled 'Weather' which contains 96453 rows of data and includes the following columns: 
+
+**'Formatted Date':** a date column which contains date and time in the format yyyy-mm-dd hh:mm:ss.ms +0000
+
+**'Summary':** summary of the cloudiness
+
+**'Precip Type':** rain or no rain
+
+**'Temperature (C)':** float value
+
+**'Apparent Temperature (C)':** float value
+
+**'Humidity':** float value
+
+**'Wind Speed (km/h)':** float value
+
+**'Wind Bearing (degrees)':** float value
+
+**'Visibility (km)':** float value
+
+**'Loud Cover':** float value
+
+**'Pressure (millibars)':** float value
+
+**'Daily Summary':** string that contains a short summary for weather
+
+### Data analysis and model prediction
+Source code can be found [here](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Source/Project_Exam_1/ProjectExam1_Question3.ipynb)
+
+
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_1.PNG)
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_2.PNG)
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_3.PNG)
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_4.PNG)
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_5.PNG)
+
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_6.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_7.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_8.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_9.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_10.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_11.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_12.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_13.PNG)
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_14.PNG)
+
+## Creating scatter plots for the data
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_15.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_16.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_17.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_18.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_19.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_20.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_21.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_23.PNG)
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_24.PNG)
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_25.PNG)
+
+### Video Link for Q4 - https://drive.google.com/file/d/1bdgrsVGONYgja2ItvOTdN2zODVcSxjkt/view?usp=sharing
 
 # Q4 
 Use the dataset spam.csv and apply classification on that. Description of the dataset:
@@ -151,13 +216,14 @@ It includes following fields:
 ### Exploratory Data Analysis (EDA)
 Let’s see how many of each class is in our data set
 ### Principal
-
-
+![principal](https://user-images.githubusercontent.com/1732922/86618187-7b194d00-bf86-11ea-85ad-3a97222f229c.png)
 ### Age
+![age](https://user-images.githubusercontent.com/1732922/86618189-7c4a7a00-bf86-11ea-857f-8fbb7499f4fa.png)
 
 86 % of females pay their loans while only 73 % of males pay their loans.
-
 ### Day of week
+![dayofweek](https://user-images.githubusercontent.com/1732922/86618192-7ce31080-bf86-11ea-9b8b-5f84fce6854c.png)
+
 
 We see that people who get the loan at the end of the week don't pay it off, so lets use Feature binarization to set a threshold value less then day 4.
 
@@ -170,6 +236,7 @@ After **feature selection** and **normalizing** the data, we fit the models.
 Naive Bayes classifies objects based on Bayes' Theorem with an assumption that the predictors (features) are independent of each other.<br>Bayes theorem is a way to calculate posterior probability P(c|x) from the P(c), P(x), P(x|c).<br>Naive Bayes is naive because it assumes the presence of a particular feature is completely unrelated to the presence of another, and each of them contribute to the posterior probability independently.<br>Therefore the posterior probability could be expressed as follows:
 
 ![Bayes' Theorem](https://anniepyim.github.io/kaggle_images/Bayes_rule.png)
+
 [Bayes' Theorem](https://www.analyticsvidhya.com/blog/2017/09/naive-bayes-explained/)<br>
 
 We could use Naive Bayes to calculate the probability of some class c given the condition x.
@@ -196,4 +263,30 @@ kNN classified an object by a majority vote of the object's neighbours, in the s
 
 ![kNN](https://anniepyim.github.io/kaggle_images/kNN.png)
 
+## 3. Support Vector Machine
+Support Vector Machine (SVM) constructs a hyperplane (or a set of hyperplanes in higher dimensional space) in the feature space, that could separate objects into classes. A good hyperplane is the one that has the largest distance to the nearest training data-point of any class. Those nearest training data points are called Support Vectors.
 
+![SVM](https://anniepyim.github.io/kaggle_images/SVM_1.png)
+
+* H1 is not a good hyperplane as it doesn't separate the classes
+* H2 does but only with small margin
+* H3 separates them with maximum margin (distance)
+
+### Parameters of SVM
+There are three main parameters which we could play with when constructing a SVM classifier:
+
+* Type of kernel
+* Gamma value
+* C value
+
+### Report
+The accuracy of the built model using different evaluation metrics:
+
+|Algorithm | Jaccard |	F1-score	|
+|------|------|------|
+|Naive Bayes	|0.67	|0.69	|
+|kNN	|0.79	|0.78	|
+|Linear SVM	|0.74	|0.63	|
+|Non-Linear SVM|0.80	|0.76	|
+
+Video: https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6078d088-5360-4099-a2d8-abf00111ba4b
