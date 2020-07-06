@@ -34,29 +34,29 @@ V1-V28: Result  of  a  PCA  Dimensionality  reduction  to  protect  user  identi
 
 Random Forest Classifier was used
 
-![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/pictures/RandomForest.png)
+![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/Q1/RandomForest.png)
 
 After analysing the data set, we saw that there was imbalance from the number of instances between the two classes. The correlation matrix indicated that there was barely any connection between V features but all of them were more or less related to "amount" and "time" features. So, all of them were kept to train the model.
 
-![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/pictures/libraryimport.png)
+![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/Q1/libraryimport.png)
 
-![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/pictures/dataanalysis.png)
+![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/Q1/dataanalysis.png)
 
-![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/pictures/dataanalysis2.png)
+![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/Q1/dataanalysis2.png)
 
-![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/pictures/score.png)
+![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/Q1/score.png)
 
-![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/pictures/confusionmatrix.png)
+![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/Q1/confusionmatrix.png)
 
 The unbalanced would affect the accuracy of classifying the minor group since there was very little data in the minor group. Hence, we decided to deal with the unbalanced data by resampling the data set. The process of handling unbalanced data included randomly dropping out a number of instances in the major group and randomizing both groups together to get a new data set to train with. The result turned out with quite positive scores.
 
-![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/pictures/handlingimbalance.png)
+![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/Q1/handlingimbalance.png)
 
-![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/pictures/createnewdata.png)
+![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/Q1/createnewdata.png)
 
-![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/pictures/score.png)
+![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/Q1/score.png)
 
-![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/pictures/confusionmatrix.png)
+![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/Q1/confusionmatrix.png)
 
 ### Video: https://www.youtube.com/watch?v=CJlt_HfRqhE&feature=youtu.be
 
