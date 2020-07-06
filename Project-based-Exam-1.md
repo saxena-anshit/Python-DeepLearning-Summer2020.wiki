@@ -17,7 +17,7 @@ The various approaches and methods used in the project involve both supervised a
 The workflow of the project was split up between the five members of the group.  We all worked over individual problems and shared them between the group. The discussion about each question is below.
 
 ## Q1
-Description of the dataset
+### Description of the dataset
 
 Time: Number of seconds elapsed between this transaction and the first transaction in the data set
 
@@ -45,11 +45,11 @@ The unbalanced would affect the accuracy of classifying the minor group since th
 
 ![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/pictures/createnewdata.png)
 
-![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/pictures/correlation2.png)
+![]https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/pictures/score.png)
 
-![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/pictures/correlation2.png)
+![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/pictures/confusionmatrix.png)
 
-Video: https://www.youtube.com/watch?v=CJlt_HfRqhE&feature=youtu.be
+### Video: https://www.youtube.com/watch?v=CJlt_HfRqhE&feature=youtu.be
 
 ## Q2
 For the second question of the exam we had to use K-means clustering on a dataset
@@ -59,7 +59,9 @@ The data being worked with in this question was a CSV with four columns of Custo
 To start we checked the data for null values of which there were none. After that the data data to be focused on was processed. From there a graph to visualize the data was created. Then an elbow graph to determine the number of clusters was created and displayed. The data showed 5 clusters would be optimal so then the data was trained with 5 clusters and then the silhouette score was produced as well as a final scatter plot with the clustered data shown.
 ### EXAM QUESTIONS 
 a. The elbow method suggested the biggest change in the slope of the data was produced from 5 clusters
+
 b. We produced a silhouette score of about 0.55 and the data did not need to be cleaned up after checking. A silhouette score of 0.55 tells us that the individual clusters are not too compact or dense as a score of 1 would be interpreted as dense clusters, but a score of 0 would indicate the clusters were too spread and not dense enough. I think around 0.5 indicates a healthy spread of the data in the clusters.
+
 c. The clustering results indicate that the data was split well among 5 clustered groups that could be interpreted later for unsupervised machine learning purposes. Before the data was trained you could easily see the 5 clustered groups so I think that the end result was success in that the groups were clustered appropriately.
 ![](https://github.com/Daylanq10/Python-DL_2020/blob/master/Python_Exam-1/Exam-1.2.jpg)
 
@@ -119,16 +121,20 @@ Both are a part of scikit-learn, a machine learning library for python.
 
 
 
-#Q5
+# Q5
 Pick any dataset online for the classification problem which includes both numeric and non-numeric features.
 
 a. Perform exploratory data analysis on the data set (it can be anything on your choice that gives insight about the dataset)
+
 b. Apply the three classification algorithms Naïve Bayes, SVM and KNN on the chosen data set and report which classifier gives better results.
+
 c. Try SVM with linear and non-linear kernels and report which one gives better performance.
 
 ## Task a:
-About dataset
+### About dataset
+
 This dataset is about past loans. The Loan_train.csv data set includes details of 346 customers whose loans are already paid off or defaulted.
+ 
 It includes following fields:
 Field : Description
 Loan_status : Whether a loan is paid off on in collection (Categorical)
@@ -140,7 +146,7 @@ Age : Age of applicant (Numeric)
 Education : Education of applicant (Categorical)
 Gender : The gender of applicant (Categorical)
 
-Exploratory Data Analysis (EDA)
+### Exploratory Data Analysis (EDA)
 Let’s see how many of each class is in our data set
 ### Principal
 
@@ -160,12 +166,16 @@ After **feature selection** and **normalizing** the data, we fit the models.
 ### Classification
 ## 1. NAIVE BAYES (NB)
 Naive Bayes classifies objects based on Bayes' Theorem with an assumption that the predictors (features) are independent of each other.<br>Bayes theorem is a way to calculate posterior probability P(c|x) from the P(c), P(x), P(x|c).<br>Naive Bayes is naive because it assumes the presence of a particular feature is completely unrelated to the presence of another, and each of them contribute to the posterior probability independently.<br>Therefore the posterior probability could be expressed as follows:
+
 ![Bayes' Theorem](https://anniepyim.github.io/kaggle_images/Bayes_rule.png)
 [Bayes' Theorem](https://www.analyticsvidhya.com/blog/2017/09/naive-bayes-explained/)<br>
+
 We could use Naive Bayes to calculate the probability of some class c given the condition x.
 
 **Step 1**: We convert the data to a frequency table.<br>
+
 **Step 2**: We calculate the probability of each outcome P(c), each weather condition P(x), and the likelihood P(x|c)<br>
+
 **Step 3**: We can then plug in the numbers into the NB equation above to calculate the probability of each outcome (class) given some weather condition P(c|x). Assign the object to the class with the highest probability<br>
 
 It's called **Gaussian NB** because it assumes the distribution of likelihood of features P(x|c) to be **Gaussian** (normal).<br>
@@ -181,4 +191,7 @@ It's called **Gaussian NB** because it assumes the distribution of likelihood of
 
 ## 2. K-NEAREST NEIGHBOUR (kNN)
 kNN classified an object by a majority vote of the object's neighbours, in the space of input parameters. The object is assigned to the class which is most common among its k (an integer specified by human) nearest neighbour. It is a non-parametric, lazy algorithm. It's non-parametric since it does not make any assumption on data distribution (the data does not have to be normally distributed). It is lazy since it does not really learn any model and make generalization of the data (It does not train some parameters of some function where input X gives output y).<br>
+
 ![kNN](https://anniepyim.github.io/kaggle_images/kNN.png)
+
+
