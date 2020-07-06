@@ -1,7 +1,16 @@
 # REPORT
 
 ## INTRODUCTION
-This project was a group collaboration over Machine Learning modules in Python consisting of group members Anh Nguyen, Anshit Saxena, Srichakradhar Nagireddy, Daylan Quinn, and Omer Khan.  
+This project was a group collaboration over Machine Learning modules in Python.
+
+| Team Members |
+| ------------ |
+| Anh Nguyen |
+| Daylan Quinn |
+| Omer Khan |
+| Anshit Saxena |
+| Srichakradhar Nagireddy |
+
 
 ## OBJECTIVES
 The first objective consisted of dataset manipulation and a supervised method classification of our choice.
