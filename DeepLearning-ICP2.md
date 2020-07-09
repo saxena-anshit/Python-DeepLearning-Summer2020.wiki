@@ -21,8 +21,6 @@ In this lesson, we will learn Neural Network, Backpropagation, Activation Functi
 | **Accuracy** | 0.982 | 0.973 | 
 | **Plots** | ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/LD_ICP2/4_1.JPG) | ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/LD_ICP2/4_2.JPG) |
 ### Task 4
-![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/LD_ICP2/4_1.JPG)
-![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/LD_ICP2/4_3.JPG)
 | | With Scaling | Without Scaling |
 | ------ | ------ | ------ |
 | **LOSS** | 0.13 | 0.6 | 
