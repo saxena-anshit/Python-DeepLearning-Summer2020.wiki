@@ -12,10 +12,10 @@ In this lesson, we will learn Neural Network, Backpropagation, Activation Functi
 ## Task 3
 ### Source Code - having 2 hidden layers with Relu as activation function and 20 Epochs
 ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/LD_ICP2/3_1.JPG)
-### New Code - having 3 hidden layers with sigmoid as activation function and 30 Epochs
+### New Code - having 4 hidden layers with sigmoid as activation function and 30 Epochs
 ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/LD_ICP2/3_2.JPG)
 
-| | With Relu (2 layers and 20 Epochs) | With Sigmoid (3 layers and 30 Epochs)  |
+| | With Relu (2 layers and 20 Epochs) | With Sigmoid (4 layers and 30 Epochs)  |
 | ------ | ------ | ------ |
 | **LOSS** | 0.13 | 0.15 | 
 | **Accuracy** | 0.982 | 0.973 | 
