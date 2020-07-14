@@ -25,7 +25,7 @@ In this lesson, we are going to discuss the types of ANNs and Recurrent Neural N
 ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/LD_ICP3/3_2.JPG)
 ### The plots of loss and accuracy using history object
 ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/LD_ICP3/3_3.JPG)
-### With Embedding layer and predictions
+### With Embedding layer
 ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/LD_ICP3/3_4.JPG)
-### The plots of loss and accuracy using history object
+### The plots of loss and accuracy using history object  and predictions
 ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/LD_ICP3/3_5.JPG)
