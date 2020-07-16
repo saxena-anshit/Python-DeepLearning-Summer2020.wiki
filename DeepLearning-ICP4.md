@@ -33,6 +33,7 @@ Program question 2 using the saved model (.h5 model)
 ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/LD_ICP4/2.JPG)
 ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/LD_ICP4/2_1.JPG)
 ### Performance change
+There was a slight increase in the accuracy
 ## Task 2
 ### Prediction with the original network after saving and loading the model
 ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/LD_ICP4/3.JPG)
