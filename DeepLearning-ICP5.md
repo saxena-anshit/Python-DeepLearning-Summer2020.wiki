@@ -8,10 +8,13 @@ In this lesson, we are going to discuss the types of ANNsand Recurrent Neural Ne
 Visualize Loss and Accuracy on the Tensorboard
 ## Task 1
 ###
-![]()
+![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/LD_ICP5/1_1.JPG)
+![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/LD_ICP5/1_2.JPG)
+![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/LD_ICP5/1_3.JPG)
 ## Task 2
 ###
-![]()
+![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/LD_ICP5/2.JPG)
 ## Task 3
 ###
-![]()
+![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/LD_ICP5/3.JPG)
+![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/LD_ICP5/3_1.JPG)
