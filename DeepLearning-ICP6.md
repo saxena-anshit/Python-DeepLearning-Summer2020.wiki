@@ -16,4 +16,5 @@ In this lesson, we are going to discuss the types of ANNsand Recurrent Neural Ne
 ### Loss and Accuracy
 ![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/LD_ICP6/4.JPG)
 ### Prediction and Plotting
-![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/LD_ICP6/1.JPG)
+![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/LD_ICP6/5.JPG)
+![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/LD_ICP6/6.JPG)
