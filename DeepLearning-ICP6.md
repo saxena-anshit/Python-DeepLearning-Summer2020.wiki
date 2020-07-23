@@ -1,17 +1,19 @@
 # Objectives
 In this lesson, we are going to discuss the types of ANNsand Recurrent Neural Network.
 ## Tasks
-1. Save the model and use the saved model to predict new text data (ex, “A lot of good things are happening. We are respected again throughout the world, and that's a great thing.@realDonaldTrump”)
-2. Apply GridSearchCV on the source code provided in the class 
-3. Apply the code on spam data set available in the source code (text classification on the spam.csvdata set)
-### Bonus Question
-Visualize Loss and Accuracy on the Tensorboard
-## Task 1
-###
-![]()
-## Task 2
-###
-![]()
-## Task 3
-###
-![]()
+1. Add one more hidden layer to the autoencoder
+2. Do the prediction on the test data and then visualize one of the reconstructed version of that test data. Also, visualize the same test data before reconstruction using Matplotlib
+3. Repeat the question 2 on the denoising autoencoder
+4. plot loss and accuracy using the history object
+## Without Noise
+### Adding a hidden layer
+![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/LD_ICP6/1.JPG)
+### Loss and Accuracy 
+![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/LD_ICP6/2.JPG)
+### Prediction and Plotting
+![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/LD_ICP6/3.JPG)
+## With Noise
+### Loss and Accuracy
+![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/LD_ICP6/4.JPG)
+### Prediction and Plotting
+![](https://github.com/saxena-anshit/Python-DeepLearning-Summer2020/blob/master/Documentation/LD_ICP6/1.JPG)
