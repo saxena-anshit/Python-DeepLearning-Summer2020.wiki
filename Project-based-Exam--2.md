@@ -167,6 +167,7 @@ We load the csv files with Articles in their names and add the headlines to all_
 #### Data Cleansing
 As a part of data cleaning, we remove all the punctuation and convert all letters to lowercase.
 
+
 ```
 ['rhythm of the streets were warrior women and yes we can play',
  'as deficit grows congress keeps spending',
@@ -180,6 +181,7 @@ As a part of data cleaning, we remove all the punctuation and convert all letter
  'worker who sent missile alert had confused drills for the real thing before'
 ]
 ```
+
 
 #### Generating Sequence of N-gram Tokens
 Language models need input as tokens. n-gram is a technique used to group the text into meaningful chunks so that they can be used for training.
@@ -198,6 +200,7 @@ Tokenization is the process of splitting sentences into words (tokens). We used 
  [753, 4, 1, 228, 161, 754, 84, 7, 162, 38, 48]]
 ```
 
+
 #### Padding the Sequences and obtain Variables
 To train the model, the input needs to have a consistent shape, which can be obtained by adding zeros to the inputs for the missing values. Padding is a process which helps us to achieve uniform length for the input.
 The last word will be used as the label.
@@ -210,7 +213,7 @@ LSTM - The Long Short Term Memory network is trained on the padded sequences to 
 
 **Dropout Layer** makes the model more regularized and prevents overfitting.
 
-````
+```
 Model: "sequential_1"
 _________________________________________________________________
 Layer (type)                 Output Shape              Param #   
@@ -227,6 +230,7 @@ Total params: 323,232
 Trainable params: 323,232
 Non-trainable params: 0
 ```
+
 
 ### Generating the text
 We need to pre-process the input the same way we did the train data and use it to pass to the model to generate new text.
